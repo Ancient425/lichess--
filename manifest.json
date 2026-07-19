@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": " Lichess ++",
+  "version": "6.7",
+  "description": "Applies a custom stylesheet & shit ton more to lichess webapp",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "lichess ++"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://lichess.org/*"
+      ],
+      "css": ["index.css"],
+      "js": ["index.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://lichess.org/@/*"
+      ],
+      "css": ["profile.css"],
+      "js": ["index.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+html,
+body,
+body * {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.page-menu__content,
+.page-menu__content * {
+    background: #121212 !important;
+    border-radius: none !important;
+}
+
+.page-menu__content {
+    border: 1.5px solid #fff !important;
+    padding: 10px !important;
+    margin: 10px !important;
+}
+
+.number-menu {
+    background: rgba(0, 0, 0, 0.5) !important;
+    border-radius: 5px !important;
+    font-family: 'Poppins', sans-serif !important;
+    padding: 5px !important;
+    margin: 5px !important;
+}
+
+.nm-item {
+    margin: 0px 5px;
+}
+
+.nm-item,
+.nm-item * {
+    background: transparent !important;
+    font-family: "cascadia code" !important;
+}
+
+.btn-rack {
+    width: max-content !important;
+    background: rgba(0, 0, 0, 0.5) !important;
+    border-radius: 5px !important;
+    font-family: 'Poppins', sans-serif !important;
+    padding: 5px !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+.btn-rack__btn,
+.btn-rack__btn>a {
+    background: transparent !important;
+    font-family: "cascadia code" !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+.btn-rack__btn>a {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-radius: 2.5px !important;
+}
+
+.btn-rack__btn:hover {
+    color: rgba(29, 133, 230, 1) !important;
+}
+
+.dropdown-window>a {
+    background: rgb(18, 18, 18) !important;
+    font-family: 'Poppins', sans-serif !important;
+    padding: 5px !important;
+    box-shadow: none !important;
+    border: none !important;
+    margin:10px !important;
+}
+
+.dropdown-window>a::before{
+    content: "" !important;
+    font-family: 'Poppins', sans-serif !important;
+    padding: 5px !important;
+}
+
+.user-infos *{
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.user-infos {
+    background: rgb(18, 18, 18) !important;
+    border-radius: 5px !important;
+    padding: 10px !important;
+    margin: 10px !important;
+}
